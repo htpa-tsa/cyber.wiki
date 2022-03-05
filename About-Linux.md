@@ -38,7 +38,7 @@ The terminal is a **command-line interface** (in contrast to a graphical user in
 
 ***
 
-### Check-up:
+### Check-Up
 
 1. Why is Linux considered a “family” of operating systems?
 1. What are “flavors” of Linux?
