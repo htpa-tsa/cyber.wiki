@@ -25,7 +25,7 @@ If you want to change your PS1, learn more [here](https://linuxconfig.org/bash-p
 
 Let’s run our first command:
 ```bash
-user@host~$ pwd
+user@host:~$ pwd
 ```
 You should be getting an output that looks something like:
 
@@ -38,13 +38,13 @@ The `pwd` command stands for “present working directory”, and requests the s
 If a command has finished running, it will create a newline and the prompt will come back:
 
 ```bash
-user@host~$ pwd
+user@host:~$ pwd
 /home/user
-user@host~$ █
+user@host:~$ █
 ```
 This is perfectly normal. However, sometimes a command will do this:
 ```bash
-user@host~$ nc 10.0.0.1 # DON'T TRY THIS COMMAND, IT IS AN EXAMPLE
+user@host:~$ nc 10.0.0.1 # DON'T TRY THIS COMMAND, IT IS AN EXAMPLE
 
 
 
