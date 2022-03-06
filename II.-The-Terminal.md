@@ -1,4 +1,4 @@
-# The Terminal and Prompt
+# Opening the Terminal and Prompt
 
 Always remember: **Treat the terminal like a text-only file explorer**. It is not a calculator or hacking machine (although it can be) – it is simply a way to access, modify, and delete files or software using text commands. Although the terminal of a completely foreign operating system may sound really intimidating at first, there are only a couple commands that you need to fully memorize!
 
