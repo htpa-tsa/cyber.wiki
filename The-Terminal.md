@@ -74,7 +74,7 @@ Note that single-letter flags are often shorthand for longer ones. For example, 
 
 ***
 
-### Check-up:
+### Check-up
 1. What should you always think of the terminal as?
 1. Where are all your personal files located?
 1. What is Linux’s root directory?
