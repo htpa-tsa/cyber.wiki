@@ -1,2 +1,2 @@
-Authored completely by [@jktrn](https://github.com/jktrn/).\
+Authored completely by [@jktrn](https://github.com/jktrn/) and [@RobertuhBruh](https://github.com/RobertuhBruh/).\
 If you want to contribute, please request for repo perms in [Discussions](https://github.com/jktrn/cyber/Discussions/)!
