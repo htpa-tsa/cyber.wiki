@@ -20,6 +20,8 @@ Here are the most common and important commands that you should memorize if you 
     user@host:~$ echo "Hello" > hello.txt
     user@host:~$ cat hello.txt # READS FILE
     Hello
+    user@host:~$ echo $USER
+    user
     ```
 
     **Important**: Mind that `>` and `>>` are two different terminal operators. Using only `>` can remove all code/text from a file and replace it with your string. On the other hand, using `>>` can add whatever phrase you’ve inputted and still keep the code/text within your file.
