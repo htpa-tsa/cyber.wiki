@@ -11,7 +11,7 @@ Here are the most common and important commands that you should memorize if you 
 
 ***
 
-* `echo` - When used alone, this command will repeat your argument, which would be `STRING`. However, you can echo "into" files with the `>` operator, which will write your string into the file argued after the operator: 
+* `echo` - When used alone, this command will repeat your argument, which could be `STRING`, a VARIABLE, or the output of a command. However, you can echo "into" files with the `>` operator, which will write your string into the file argued after the operator: 
 
     ```bash
     user@host:~$ echo "Hello"
