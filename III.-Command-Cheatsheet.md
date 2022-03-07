@@ -195,7 +195,7 @@ Here are the most common and important commands that you should memorize if you 
 	```
 	Let's analyze this:
 	- `-`: Indicates this entry is a file. If this character is `d`, the entry is a directory.
-	- `rwx`: The first group of three characters belong to the superuser. This means that the superuser can read, write _and_ execute this file.
+	- `rwx`: The first group of three characters belong to the superuser. This means that the superuser (root) can read, write _and_ execute this file.
 	- `rw-`: The second group of three characters belongs to your user's group. This means that everyone in your group can read and write this file, but _cannot_ execute it, as indicated with the `-`.
 	- `r--`: The final group of three characters belongs to the user itself. You can only read this file, but cannot write to it or execute it.
 
